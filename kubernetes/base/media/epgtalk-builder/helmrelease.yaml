@@ -16,7 +16,7 @@ spec:
           app:
             image:
               repository: ghcr.io/acidjesuz/epgtalk-builder
-              tag: 2.1.0@sha256:955c0208d1591284e40dcb042d1a5f660b5c0ebd6aa76a10b409c52618877cf1
+              tag: 2.1.1@sha256:4701322774b090b49773a71a2ce948055969902b8d8d979d2e4c02bfcbc06d28
             env:
               TZ: ${TIMEZONE}
             resources:
