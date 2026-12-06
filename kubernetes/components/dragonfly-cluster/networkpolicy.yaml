@@ -30,7 +30,7 @@ metadata:
 spec:
   ingress:
     - from:
-        - podSelector: { }
+        - podSelector: {}
       ports:
         - port: 6379
           protocol: TCP

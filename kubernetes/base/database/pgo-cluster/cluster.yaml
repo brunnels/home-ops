@@ -33,7 +33,7 @@ spec:
       replicas: ${NODE_COUNT:-${PGO_REPLICAS:-3}"}
       dataVolumeClaimSpec:
         storageClassName: ${LOCAL_STORAGECLASS:=openebs-hostpath}
-        accessModes: [ "ReadWriteOnce" ]
+        accessModes: ["ReadWriteOnce"]
         resources:
           requests:
             storage: 5Gi

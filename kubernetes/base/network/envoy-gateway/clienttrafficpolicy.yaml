@@ -16,11 +16,11 @@ spec:
           value: "%DOWNSTREAM_REMOTE_ADDRESS_WITHOUT_PORT%"
   http2:
     onInvalidMessage: TerminateStream
-  http3: { }
+  http3: {}
   targetSelectors:
     - group: gateway.networking.k8s.io
       kind: Gateway
-  tcpKeepalive: { }
+  tcpKeepalive: {}
   tls:
     minVersion: "1.2"
     alpnProtocols:
