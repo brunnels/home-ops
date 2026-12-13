@@ -16,7 +16,7 @@ spec:
           app:
             image:
               repository: ghcr.io/modelcontextprotocol/inspector
-              tag: 2.18.0@sha256:7abcad58fa5cdcf9af6635ef13ee41a2fff95eaa3702a01536ab32e8f9f7cbb3
+              tag: 2.19.0@sha256:02c0582c9a316a2062293b4dba8949a9fbf913c21be66b1e7d4a2f322fcd1fd7
             args:
               - --transport
               - http
