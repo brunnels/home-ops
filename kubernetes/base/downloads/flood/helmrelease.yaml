@@ -49,7 +49,7 @@ spec:
           transmission:
             image:
               repository: ghcr.io/home-operations/transmission
-              tag: 4.1.4@sha256:4d7179443512c84e564e2c8c5e5f17b0db069f63a48eded5f0e371f7429a7463
+              tag: 4.1.5@sha256:2c23fede18261a1b664f8ccabbbce9cb0955d8db182b7b2dc36cb67ebf2d088f
             env:
               TRANSMISSION__IDLE_SEEDING_LIMIT: 10080
               TRANSMISSION__IDLE_SEEDING_LIMIT_ENABLED: "true"
