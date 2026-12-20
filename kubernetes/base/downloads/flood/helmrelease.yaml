@@ -28,7 +28,7 @@ spec:
           app:
             image:
               repository: docker.io/jesec/flood
-              tag: 4.17.1@sha256:46cc67e758b9f9cb311bf3fe1f36a8643f006f28d75e596357757d8a66a55e15
+              tag: 4.20.1@sha256:d4791651cc5e3b91a10ba80e2bb9374c4109cc12e3c3c62156cd27ed232cb6ee
             env:
               FLOOD_OPTION_noauth: "true"
               FLOOD_OPTION_port: &port 80
