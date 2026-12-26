@@ -79,15 +79,15 @@ url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/82
 provenance = "github-attestations"
 
 [[tools."github:postfinance/topf"]]
-version = "0.6.2"
+version = "0.7.0"
 backend = "github:postfinance/topf"
-specifiers = ["v0.6.2"]
+specifiers = ["v0.7.0"]
 
 [tools."github:postfinance/topf"."platforms.linux-x64"]
-checksum = "sha256:793dc87c97a6545fd73db82c3558306644d9e6914010f2636d1470cf55272405"
+checksum = "sha256:ddfd8cced5c6298b1bbd2bfb26e41ead474fbec0b8ba1624515df2cff8326f7d"
 checksum_source = "mise-versions"
-url = "https://github.com/postfinance/topf/releases/download/v0.6.2/topf_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/668624308"
+url = "https://github.com/postfinance/topf/releases/download/v0.7.0/topf_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/postfinance/topf/releases/assets/928749579"
 
 [[tools.gum]]
 version = "2.0.2"
