@@ -68,14 +68,14 @@ url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606262"
 provenance = "github-attestations"
 
 [[tools."github:home-operations/flate"]]
-version = "0.8.2"
+version = "0.8.3"
 backend = "github:home-operations/flate"
-specifiers = ["v0.8.2"]
+specifiers = ["v0.8.3"]
 
 [tools."github:home-operations/flate"."platforms.linux-x64"]
-checksum = "sha256:04ace7eae3a7f4ed3b3636ce08aeb5f5146866476501005c820efbde0656f2a1"
-url = "https://github.com/home-operations/flate/releases/download/v0.8.2/flate_0.8.2_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/822362512"
+checksum = "sha256:b014584efef9ce2f6525f0c08ba5aaba6ee17310721b94ffe38d6c8bc44ef322"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409782"
 provenance = "github-attestations"
 
 [[tools."github:postfinance/topf"]]
