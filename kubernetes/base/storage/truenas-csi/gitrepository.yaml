@@ -8,7 +8,7 @@ spec:
   interval: 15m
   url: https://github.com/truenas/truenas-csi
   ref:
-    tag: v1.4.0
+    tag: v1.5.0
   ignore: |
     # exclude all
     /*
