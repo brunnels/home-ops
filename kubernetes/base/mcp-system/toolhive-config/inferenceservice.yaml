@@ -9,7 +9,7 @@ metadata:
 spec:
   modelRef: toolhive-embed
   runtime: llamacpp
-  image: ghcr.io/ggml-org/llama.cpp:server@sha256:70418097fb0c345b461a32359a2ac0273e7bf455180037ee4ebc0952dbe220c2
+  image: ghcr.io/ggml-org/llama.cpp:server@sha256:97ba96a1de11d6adfabc751797ad481a32078097ee369770007db538b44e67a4
   rolloutPolicy:
     waitForIdle: true
     idleTimeoutSeconds: 86400
