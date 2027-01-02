@@ -25,7 +25,7 @@ spec:
           app:
             image:
               repository: ghcr.io/seerr-team/seerr
-              tag: develop@sha256:8f9392aca7d7f20ae5d09351a831e3f422bde5a7f165d2a797553afbda6ad35e
+              tag: develop@sha256:0b10642dac0baaf4550ac99a53b4f18e100c3bffbadd934c5e777ca00c6fff02
             env:
               LOG_LEVEL: info
               PORT: &port 80
